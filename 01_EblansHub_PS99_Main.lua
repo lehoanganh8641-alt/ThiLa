@@ -1,4 +1,3 @@
--- deobf by kiendz novahub :https://discord.gg/NsFtNFMvBf
 local function __tfor_prep(f, s, v)
     if type(f) ~= "function" then
         local mt = getmetatable(f)
