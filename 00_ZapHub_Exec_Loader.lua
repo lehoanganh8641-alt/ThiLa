@@ -1,4 +1,3 @@
--- deobf by kiendz novahub :https://discord.gg/NsFtNFMvBf
 local SupportedGameIds = {
     [3317771874] = true,
     [6401952734] = true,
