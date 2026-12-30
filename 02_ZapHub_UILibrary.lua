@@ -1,4 +1,3 @@
--- deobf by kiendz novahub :https://discord.gg/NsFtNFMvBf
 local Players = game:GetService("Players")
 local HttpService = game:GetService("HttpService")
 local UserInputService = game:GetService("UserInputService")
